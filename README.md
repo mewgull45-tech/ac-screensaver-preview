@@ -1,5 +1,8 @@
 # 刺客标志与终端文案轮换预览
 
+![屏保预览](preview.png)
+
+
 一个 Windows 窗口预览：由字符组成的红色标志逐步显现并解码消散，与原文案交替显示。文案轮流使用 BinaryPath、Decrypt、ErrorCorrect 和 Print 动效。
 
 仓库包含窗口预览和 Windows 屏保源码。`screensaver-previewfix.py` 支持全屏运行（/s）、设置提示（/c）及屏保设置页嵌入预览（/p）；预览首次加载可能需要数秒。
